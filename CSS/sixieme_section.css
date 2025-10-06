@@ -1,0 +1,118 @@
+
+.sixieme_section{
+    width: 100%;
+    padding: 0rem 1rem 5rem 10rem;
+}
+
+.sixieme_section h3{
+    color: var(--jaune-color);
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.sixieme_section h2{
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem; 
+    color: var(--blanc-color);
+}
+.section_six{
+    display: flex;
+    gap: 2rem;
+    padding-top: 5rem;
+}
+.section_six_contenu ul{
+    display: flex;
+    gap: 2rem;
+    writing-mode: vertical-lr;
+ 
+}
+.section_six_contenu ul li a{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--blanc-color);
+}
+.section_six_contenu ul li a:hover{
+    color: var(--jaune-color);
+    transition: .5s ease;
+}
+.section_six_contenu ul li .contenu_active {
+    color: var(--jaune-color);
+}
+.section_six_container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 2rem;
+}
+.container_grid_item{
+    width: 100%;
+    height: 400px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 40px;
+}
+.container_grid_bg1{
+    background-image: url(../IMAGES/image6.jpg);
+}
+.container_grid_bg2{
+    background-image: url(../IMAGES/image17.gif);
+}
+.container_grid_bg3{
+    background-image: url(../IMAGES/image10.jpg);
+}
+.container_grid_bg4{
+    background-image: url(../IMAGES/image12.jpeg);
+}
+.container_grid_bg5{
+    background-image: url(../IMAGES/image13.jpg);
+}
+.container_grid_bg6{
+    background-image: url(../IMAGES/image15.jpg);
+}
+.container_grid_bg7{
+    background-image: url(../IMAGES/image6.jpeg);
+}
+.container_grid_bg8{
+    background-image: url(../IMAGES/image18.jpeg);
+}
+.container_grid_bg9{
+    background-image: url(../IMAGES/image14.jpg);
+}
+
+@media screen and (max-width: 1150px){
+    .section_six_container{
+        gap: 1rem;
+        transition: .5s ease;
+    }
+}
+@media screen and (max-width: 1000px){
+    .section_six_container{
+        grid-template-columns: auto auto;
+        gap: 2rem;
+        transition: .5s ease;
+    }
+    .sixieme_section{
+        padding-left: 5rem;
+        transition: .5s ease;
+    }
+    .section_six_container{
+        gap: 1rem;
+        transition: .5s ease;
+    }
+    
+}
+@media screen and (max-width: 700px){
+    .section_six{
+        gap: 1rem;
+        transition: .5s ease;
+    }
+    .sixieme_section{
+        padding-left: 2rem;
+        transition: .5s ease;
+    }
+    .section_six_container{
+        grid-template-columns: auto;
+        transition: .5s ease;
+    }
+}

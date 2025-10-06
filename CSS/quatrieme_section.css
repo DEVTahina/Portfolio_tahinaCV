@@ -1,0 +1,173 @@
+.quatrieme_section{
+    width: 100%;
+    height: auto;
+    padding: 0 5rem 0rem 10rem;
+}
+.quatrieme_section h3{
+    color: var(--jaune-color);
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.quatrieme_section h2{
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem; 
+    color: var(--blanc-color);
+}
+.section_after_quatre::after{
+    content: '';
+    height: 5px;
+    width: 6rem;
+    background: var(--jaune-color);
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    z-index: 1;
+    }
+.section_quatrieme{
+    display: grid;
+    width: 100%;
+    grid-template-columns: 25% 25% 25% 25%;
+    padding: 0 2rem;
+}
+.quatrieme_section_container{
+    display: flex;
+    width: 300px;
+    padding: 50px 0;
+    border-radius: 8px;
+    row-gap: 30px;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+}
+.quatrime_section_container_circular{
+    position: relative;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background: conic-gradient(rgb(255, 215, 15) 3.6deg, #ededed 0deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quatrime_section_container_circular::before{
+    content: "";
+    position: absolute;
+    height: 160px;
+    width: 160px;
+    border-radius: 50%;
+    background-color: transparent;
+}
+.quatrime_section_container_value{
+    position: relative;
+    font-size: 40px;
+    font-weight: 600;
+    color: var(--black-color);
+}
+.quatrime_section_contenu{
+    font-size: 30px;
+    font-weight: 500;
+    color: var(--blanc-color);
+}
+.fa-html5{
+    color: #e58600;
+}
+.fa-css3-alt{
+    color: #2180e6;
+}
+.fa-python{
+    color: #2c92ff;
+}
+.fa-java{
+    color: #755ff2;
+}
+.fa-js-square{
+    color: var(--jaune-color);
+}
+.fa-php{
+    color: #602af5;
+}
+.fa-database{
+    color: #66adf9;
+}
+.fa-react{
+    color: #14f135;
+}
+
+@media screen and (max-width: 1440px){
+    .quatrieme_section{
+        padding: 0;
+    }
+    .quatrieme_section h2, .quatrieme_section h3{
+        padding-left: 5rem;
+    }
+    .section_after_quatre::after{
+        left: 80px;
+    }
+    .quatrieme_section_container{
+        display: flex;
+        width: 100%;
+    }
+}
+@media screen and (max-width: 1100px){
+    .quatrime_section_container_circular{
+        height: 180px;
+        width: 180px;
+        transition: 0.5s ease;
+    }
+    .quatrime_section_contenu{
+        font-size: 20px;
+    }
+}
+@media screen and (max-width: 850px){
+    .quatrime_section_container_circular{
+        height: 140px;
+        width: 140px;
+        transition: 0.5s ease;
+    }
+    .quatrime_section_container_value{
+        font-size: 30px;
+    }
+    .quatrime_section_contenu{
+        font-size: 12px;
+        transition: 0.5s ease;
+    }
+    .section_quatrieme{
+        padding: 0;
+    }
+}
+@media screen and (max-width: 700px){
+    .quatrieme_section{
+        padding: 0 0 0 1rem;
+        transition: 0.5s ease;
+    }
+    .section_quatrieme{
+        grid-template-columns: 50% 50%;
+        transition: 0.5s ease;
+    }
+    .quatrime_section_container_circular{
+        height: 180px;
+        width: 180px;
+        transition: 0.5s ease;
+    }
+    .quatrime_section_contenu{
+        font-size: 20px;
+    }
+}
+@media screen and (max-width: 600px){
+    .quatrieme_section h2, .quatrieme_section h3{
+        padding-left: 1rem;
+        transition: 0.5s ease;
+    }
+    .section_after_quatre::after{
+        left: 20px;
+    }
+}
+@media screen and (max-width: 400px){
+    .section_quatrieme{
+        display: flex;
+        flex-direction: column;
+        transition: 0.5s ease;
+    }
+
+}

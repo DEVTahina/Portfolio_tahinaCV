@@ -1,0 +1,23 @@
+@charset "UTF-8";
+* {
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+   scroll-behavior: smooth;
+   scroll-padding-top: 4rem;
+   list-style: none;
+   text-decoration: none;
+   font-family: sans-serif;
+   }
+
+:root{
+   --jaune-color:rgb(255, 215, 15);
+   --black-color:rgb(0, 0, 0);
+   --blanc-color:rgb(255, 255, 255);
+   --bg-color:rgb(13, 19, 38);
+   --gris-color:rgba(59, 66, 98, 0.581);
+   --blanc-gris-color:rgb(168, 168, 168);
+}
+body{
+   background-color: var(--bg-color);
+}
